@@ -1,0 +1,48 @@
+<html>
+
+<head>
+    <title>People</title>
+    <script src="api.js" defer></script>
+    <script src="functions.js" defer></script>
+    <script src="people.js" defer></script>
+    <link rel="stylesheet" href="index.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+
+<body>
+    <div id="mask"></div>
+    <div id="page-title">
+        <h1>Amazing Movie Database</h1>
+        <button id="menu-icon">
+            <span class="material-symbols-outlined">density_small</span>
+        </button>
+    </div>
+    <div id="search-div">
+        <div id="search-bar">
+            <input id="search-text" type="text" placeholder="Search for a movie, tv show, or a person"/>
+            <select id="categ">
+                <option value="all">All</option>
+                <option value="movies">Movies</option>
+                <option value="television">Television</option>
+                <option value="people">People</option>
+            </select>
+            <button id="search-button"><span class="material-symbols-outlined">search</span></button>
+        </div>
+    </div>
+    <div id="button-div">
+        <a class="search-button" id="dash-button" href="index.html"><span class="material-symbols-outlined">cottage</span>Dashboard</a>
+        <a class="search-button" id="movie-button" href="movies.html"><span class="material-symbols-outlined">theaters</span>Movies</a>
+        <a class="search-button" id="tv-button" href="tv.html"><span class="material-symbols-outlined">tv_gen</span>Television</a>
+        <a class="search-button" id="person-button" href="people.html"><span class="material-symbols-outlined">groups</span>People</a>
+    </div>
+    <div id="container">
+        <h1>People</h1>
+        <div id="people-div"></div>
+        <div id="page-buttons">
+            <button id="prev-button"><span class="material-symbols-outlined">keyboard_backspace</span></button>
+            <button id="next-button"><span class="material-symbols-outlined">arrow_right_alt</span></button>
+        </div>
+    </div>
+</body>
+
+</html>

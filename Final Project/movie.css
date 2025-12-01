@@ -1,0 +1,28 @@
+@keyframes carousel {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+#carousel-wrapper {
+    margin-top: 30px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+#carousel {
+    display: flex;
+    width: fit-content;
+    margin-top: 50px;
+}
+
+#carousel > .image{
+    animation: carousel 1000 1s linear;
+}
+
+body > h2 {
+    text-align: center;
+}
